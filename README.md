@@ -25,19 +25,19 @@ SNS publish failed with `AuthorizationError`. Fixed by allowing
  ## Screenshots
 
 ### 1. Trigger setup
-![S3 EventBridge notifications](screenshots/01-s3-eventbridge-on.png)
-![EventBridge rule](screenshots/02-eventbridge-rule.png)
-![EventBridge target](screenshots/03-eventbridge-target.png)
+![S3 EventBridge notifications](screenshot/01-s3-eventbridge-on.png)
+![EventBridge rule](screenshot/02-eventbridge-rule.png)
+![EventBridge target](screenshot/03-eventbridge-target.png)
 
 ### 2. Lambda and permissions
-![Lambda code](screenshots/04-lambda-code.png)
-![Environment variables](screenshots/05-lambda-env-variables.png)
-![IAM role](screenshots/06-iam-role.png)
+![Lambda code](screenshot/04-lambda-code.png)
+![Environment variables](screenshot/05-lambda-env-variables.png)
+![IAM role](screenshot/06-iam-role.png)
 
 ### 3. Results
-![Clean bucket](screenshots/07-clean-bucket.png)
-![Success email](screenshots/08-success-email.png)
-![Failure email](screenshots/09-failed-email.png)
+![Clean bucket](screenshot/07-clean-bucket.png)
+![Success email](screenshot/08-success-email.png)
+![Failure email](screenshot/09-failed-email.png)
 
 ### 4. Troubleshooting
-![Authorization error log](screenshots/10-troubleshooting-log.png) 
+![Authorization error log](screenshot/10-troubleshooting-log.png) 
